@@ -68,6 +68,15 @@ document.addEventListener("DOMContentLoaded", () => {
                 console.error("Error:", err);
             });
 
+        if (selectedRating >= 4) {
+            setTimeout(() => {
+                window.open(
+                    "https://share.google/aOWVCRmf4VW4uVELt",
+                    "_blank"
+                );
+            }, 1500);
+        }
+
 
         // Transition to Thank You
         // 1. Hide the main content elements
